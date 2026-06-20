@@ -5,7 +5,7 @@ function App() {
 
   useEffect(() => {
     // Apne chal rahe local backend server se data fetch kar rahe hain
-    fetch('http://localhost:5000/')
+    fetch('https://my-free-fullstack-app.onrender.com')
       .then((res) => res.json())
       .then((data) => setMessage(data.message))
       .catch((err) => setMessage('Backend se connect nahi ho paya!'))
